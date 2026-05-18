@@ -1,5 +1,7 @@
 # NovaStack Outreach Dashboard
 
+![NovaStack Dashboard Preview](./screenshot.png)
+
 A professional React + Tailwind CSS dashboard for agency outreach with AI-generated email drafts and campaign analytics.
 
 ## Tech Stack
@@ -13,8 +15,5 @@ A professional React + Tailwind CSS dashboard for agency outreach with AI-genera
 - Dynamic dark-themed dashboard interface
 - Sidebar with recent pitches and CRM tracking
 
-## Screenshots
-*(Screenshots coming soon)*
-
 ## Live Demo
-*(Link will be added after deployment)*
+[https://novastack-dashboard.vercel.app/](https://novastack-dashboard.vercel.app/)
